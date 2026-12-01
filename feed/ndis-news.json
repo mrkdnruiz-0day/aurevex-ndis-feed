@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "name": "NDIA",
+      "checkedAt": "2026-12-01T22:52:19.630Z",
+      "successAt": "2026-12-01T22:52:19.630Z",
+      "available": true,
+      "items": [
+        {
+          "title": "New pricing schedule – effective 1 December 2026",
+          "url": "https://www.ndis.gov.au/news/11786-new-pricing-schedule-effective-1-december-2026",
+          "source": "NDIA"
+        },
+        {
+          "title": "Planned system updates 28 November – 3 December 2026",
+          "url": "https://www.ndis.gov.au/news/11785-planned-system-updates-28-november-3-december-2026",
+          "source": "NDIA"
+        },
+        {
+          "title": "Stronger NDIS claim checks stop millions in suspicious claims",
+          "url": "https://www.ndis.gov.au/news/11774-stronger-ndis-claim-checks-stop-millions-suspicious-claims",
+          "source": "NDIA"
+        },
+        {
+          "title": "Improving how people with psychosocial disability apply to the NDIS",
+          "url": "https://www.ndis.gov.au/news/11777-improving-how-people-psychosocial-disability-apply-ndis",
+          "source": "NDIA"
+        },
+        {
+          "title": "Tougher controls target NDIS fraud as offender jailed",
+          "url": "https://www.ndis.gov.au/news/11778-tougher-controls-target-ndis-fraud-offender-jailed",
+          "source": "NDIA"
+        },
+        {
+          "title": "NDIS online data updated",
+          "url": "https://www.ndis.gov.au/news/11776-ndis-online-data-updated",
+          "source": "NDIA"
+        }
+      ]
+    },
+    {
+      "name": "NDIS Commission",
+      "checkedAt": "2026-12-01T22:52:20.541Z",
+      "successAt": "2026-12-01T22:52:20.541Z",
+      "available": true,
+      "items": [
+        {
+          "title": "Fraud stops here. Harm stops here. Practical guidance to prevent harm and fraud",
+          "url": "https://www.ndiscommission.gov.au/about-us/news-and-events/harm-stops-here-fraud-stops-here-practical-guidance-prevent-harm-and-fraud",
+          "source": "NDIS Commission"
+        },
+        {
+          "title": "NDIS Regulator steps up action to prevent fraud and harm",
+          "url": "https://www.ndiscommission.gov.au/about-us/news-and-events/ndis-regulator-steps-action-prevent-fraud-and-harm",
+          "source": "NDIS Commission"
+        },
+        {
+          "title": "NDIS Commission publishes Annual Report highlighting stronger safeguards for participants",
+          "url": "https://www.ndiscommission.gov.au/about-us/news-and-events/ndis-commission-publishes-annual-report-highlighting-stronger-safeguards",
+          "source": "NDIS Commission"
+        },
+        {
+          "title": "NDIS regulator launches national inquiry into practices that restrict the liberty of people with disability",
+          "url": "https://www.ndiscommission.gov.au/about-us/news-and-events/ndis-regulator-launches-national-inquiry-practices-restrict-liberty-people",
+          "source": "NDIS Commission"
+        },
+        {
+          "title": "New pilot Community Check-In Program to strengthen NDIS safeguards in the NT",
+          "url": "https://www.ndiscommission.gov.au/about-us/news-and-events/new-pilot-community-check-program-strengthen-ndis-safeguards-nt",
+          "source": "NDIS Commission"
+        },
+        {
+          "title": "New First Nations resources support safer and more informed participation in the NDIS",
+          "url": "https://www.ndiscommission.gov.au/about-us/news-and-events/new-first-nations-resources-support-safer-and-more-informed-participation",
+          "source": "NDIS Commission"
+        }
+      ]
+    }
+  ]
+}
