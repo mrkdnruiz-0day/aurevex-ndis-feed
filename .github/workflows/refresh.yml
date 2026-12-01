@@ -1,0 +1,44 @@
+name: Refresh official NDIS news
+on:
+  schedule:
+    - cron: '17 8,20 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ndis-news-snapshot
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test collector
+        run: python3 -B -m unittest discover -s tests
+      - name: Collect official announcements
+        id: collect
+        shell: bash
+        run: |
+          status=0
+          python3 -B collect.py || status=$?
+          if [[ "$status" != 0 && "$status" != 2 ]]; then exit "$status"; fi
+          echo "status=$status" >> "$GITHUB_OUTPUT"
+      - name: Save public snapshot
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- feed/ndis-news.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Refresh official NDIS announcements"
+          git push origin HEAD:refs/heads/main
+      - name: Report publisher outage
+        if: steps.collect.outputs.status == '2'
+        run: |
+          echo "::warning::At least one official publisher was unavailable. The snapshot retains its previous successful announcements."
+          exit 1
