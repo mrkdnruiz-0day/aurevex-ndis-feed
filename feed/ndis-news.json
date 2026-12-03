@@ -3,10 +3,20 @@
   "sources": [
     {
       "name": "NDIA",
-      "checkedAt": "2026-12-01T22:57:33.535Z",
-      "successAt": "2026-12-01T22:57:33.535Z",
+      "checkedAt": "2026-12-03T10:20:32.975Z",
+      "successAt": "2026-12-03T10:20:32.975Z",
       "available": true,
       "items": [
+        {
+          "title": "Planned system updates 4-5 December 2026",
+          "url": "https://www.ndis.gov.au/news/11788-planned-system-updates-4-5-december-2026",
+          "source": "NDIA"
+        },
+        {
+          "title": "NDIS claiming rules tightened to protect participants from bad actors",
+          "url": "https://www.ndis.gov.au/news/11787-ndis-claiming-rules-tightened-protect-participants-bad-actors",
+          "source": "NDIA"
+        },
         {
           "title": "New pricing schedule – effective 1 December 2026",
           "url": "https://www.ndis.gov.au/news/11786-new-pricing-schedule-effective-1-december-2026",
@@ -26,23 +36,13 @@
           "title": "Improving how people with psychosocial disability apply to the NDIS",
           "url": "https://www.ndis.gov.au/news/11777-improving-how-people-psychosocial-disability-apply-ndis",
           "source": "NDIA"
-        },
-        {
-          "title": "Tougher controls target NDIS fraud as offender jailed",
-          "url": "https://www.ndis.gov.au/news/11778-tougher-controls-target-ndis-fraud-offender-jailed",
-          "source": "NDIA"
-        },
-        {
-          "title": "NDIS online data updated",
-          "url": "https://www.ndis.gov.au/news/11776-ndis-online-data-updated",
-          "source": "NDIA"
         }
       ]
     },
     {
       "name": "NDIS Commission",
-      "checkedAt": "2026-12-01T22:57:34.257Z",
-      "successAt": "2026-12-01T22:57:34.257Z",
+      "checkedAt": "2026-12-03T10:20:33.616Z",
+      "successAt": "2026-12-03T10:20:33.616Z",
       "available": true,
       "items": [
         {
