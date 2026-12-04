@@ -3,10 +3,15 @@
   "sources": [
     {
       "name": "NDIA",
-      "checkedAt": "2026-12-03T10:20:32.975Z",
-      "successAt": "2026-12-03T10:20:32.975Z",
+      "checkedAt": "2026-12-04T07:03:21.420Z",
+      "successAt": "2026-12-04T07:03:21.420Z",
       "available": true,
       "items": [
+        {
+          "title": "Pricing changes to improve quality and accountability in the NDIS",
+          "url": "https://www.ndis.gov.au/news/11789-pricing-changes-improve-quality-and-accountability-ndis",
+          "source": "NDIA"
+        },
         {
           "title": "Planned system updates 4-5 December 2026",
           "url": "https://www.ndis.gov.au/news/11788-planned-system-updates-4-5-december-2026",
@@ -31,18 +36,13 @@
           "title": "Stronger NDIS claim checks stop millions in suspicious claims",
           "url": "https://www.ndis.gov.au/news/11774-stronger-ndis-claim-checks-stop-millions-suspicious-claims",
           "source": "NDIA"
-        },
-        {
-          "title": "Improving how people with psychosocial disability apply to the NDIS",
-          "url": "https://www.ndis.gov.au/news/11777-improving-how-people-psychosocial-disability-apply-ndis",
-          "source": "NDIA"
         }
       ]
     },
     {
       "name": "NDIS Commission",
-      "checkedAt": "2026-12-03T10:20:33.616Z",
-      "successAt": "2026-12-03T10:20:33.616Z",
+      "checkedAt": "2026-12-04T07:03:22.434Z",
+      "successAt": "2026-12-04T07:03:22.434Z",
       "available": true,
       "items": [
         {
