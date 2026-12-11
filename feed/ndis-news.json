@@ -3,10 +3,15 @@
   "sources": [
     {
       "name": "NDIA",
-      "checkedAt": "2026-12-10T18:52:39.856Z",
-      "successAt": "2026-12-10T18:52:39.856Z",
+      "checkedAt": "2026-12-11T11:07:51.537Z",
+      "successAt": "2026-12-11T11:07:51.537Z",
       "available": true,
       "items": [
+        {
+          "title": "NDIS price cap and plan pause",
+          "url": "https://www.ndis.gov.au/news/11790-ndis-price-cap-and-plan-pause",
+          "source": "NDIA"
+        },
         {
           "title": "Pricing changes to improve quality and accountability in the NDIS",
           "url": "https://www.ndis.gov.au/news/11789-pricing-changes-improve-quality-and-accountability-ndis",
@@ -31,18 +36,13 @@
           "title": "Planned system updates 28 November – 3 December 2026",
           "url": "https://www.ndis.gov.au/news/11785-planned-system-updates-28-november-3-december-2026",
           "source": "NDIA"
-        },
-        {
-          "title": "Stronger NDIS claim checks stop millions in suspicious claims",
-          "url": "https://www.ndis.gov.au/news/11774-stronger-ndis-claim-checks-stop-millions-suspicious-claims",
-          "source": "NDIA"
         }
       ]
     },
     {
       "name": "NDIS Commission",
-      "checkedAt": "2026-12-10T18:52:40.827Z",
-      "successAt": "2026-12-10T18:52:40.827Z",
+      "checkedAt": "2026-12-11T11:07:53.454Z",
+      "successAt": "2026-12-11T11:07:53.454Z",
       "available": true,
       "items": [
         {
