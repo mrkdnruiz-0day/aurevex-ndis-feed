@@ -3,10 +3,15 @@
   "sources": [
     {
       "name": "NDIA",
-      "checkedAt": "2026-12-13T18:23:33.506Z",
-      "successAt": "2026-12-13T18:23:33.506Z",
+      "checkedAt": "2026-12-14T09:41:09.705Z",
+      "successAt": "2026-12-14T09:41:09.705Z",
       "available": true,
       "items": [
+        {
+          "title": "Changes to NDIS pricing",
+          "url": "https://www.ndis.gov.au/news/11791-changes-ndis-pricing",
+          "source": "NDIA"
+        },
         {
           "title": "NDIS price cap and plan pause",
           "url": "https://www.ndis.gov.au/news/11790-ndis-price-cap-and-plan-pause",
@@ -31,19 +36,14 @@
           "title": "New pricing schedule – effective 1 December 2026",
           "url": "https://www.ndis.gov.au/news/11786-new-pricing-schedule-effective-1-december-2026",
           "source": "NDIA"
-        },
-        {
-          "title": "Planned system updates 28 November – 3 December 2026",
-          "url": "https://www.ndis.gov.au/news/11785-planned-system-updates-28-november-3-december-2026",
-          "source": "NDIA"
         }
       ]
     },
     {
       "name": "NDIS Commission",
-      "checkedAt": "2026-12-13T18:23:34.675Z",
+      "checkedAt": "2026-12-14T09:41:24.991Z",
       "successAt": "2026-12-13T18:23:34.675Z",
-      "available": true,
+      "available": false,
       "items": [
         {
           "title": "Fraud stops here. Harm stops here. Practical guidance to prevent harm and fraud",
