@@ -3,10 +3,20 @@
   "sources": [
     {
       "name": "NDIA",
-      "checkedAt": "2026-12-17T01:54:41.243Z",
-      "successAt": "2026-12-17T01:54:41.243Z",
+      "checkedAt": "2026-12-17T10:28:58.738Z",
+      "successAt": "2026-12-17T10:28:58.738Z",
       "available": true,
       "items": [
+        {
+          "title": "Phoenixing crackdown and payment controls keep crooks from the NDIS",
+          "url": "https://www.ndis.gov.au/news/11796-phoenixing-crackdown-and-payment-controls-keep-crooks-ndis",
+          "source": "NDIA"
+        },
+        {
+          "title": "NDIS safeguards protect participants as offender jailed",
+          "url": "https://www.ndis.gov.au/news/11794-ndis-safeguards-protect-participants-offender-jailed",
+          "source": "NDIA"
+        },
         {
           "title": "Changes to NDIS pricing",
           "url": "https://www.ndis.gov.au/news/11791-changes-ndis-pricing",
@@ -26,25 +36,20 @@
           "title": "Planned system updates 4-5 December 2026",
           "url": "https://www.ndis.gov.au/news/11788-planned-system-updates-4-5-december-2026",
           "source": "NDIA"
-        },
-        {
-          "title": "NDIS claiming rules tightened to protect participants from bad actors",
-          "url": "https://www.ndis.gov.au/news/11787-ndis-claiming-rules-tightened-protect-participants-bad-actors",
-          "source": "NDIA"
-        },
-        {
-          "title": "New pricing schedule – effective 1 December 2026",
-          "url": "https://www.ndis.gov.au/news/11786-new-pricing-schedule-effective-1-december-2026",
-          "source": "NDIA"
         }
       ]
     },
     {
       "name": "NDIS Commission",
-      "checkedAt": "2026-12-17T01:54:43.014Z",
-      "successAt": "2026-12-17T01:54:43.014Z",
+      "checkedAt": "2026-12-17T10:28:59.370Z",
+      "successAt": "2026-12-17T10:28:59.370Z",
       "available": true,
       "items": [
+        {
+          "title": "Provider fact sheets updated to provide clearer guidance",
+          "url": "https://www.ndiscommission.gov.au/about-us/news-and-events/provider-fact-sheets-updated-provide-clearer-guidance",
+          "source": "NDIS Commission"
+        },
         {
           "title": "Fraud stops here. Harm stops here. Practical guidance to prevent harm and fraud",
           "url": "https://www.ndiscommission.gov.au/about-us/news-and-events/harm-stops-here-fraud-stops-here-practical-guidance-prevent-harm-and-fraud",
@@ -68,11 +73,6 @@
         {
           "title": "New pilot Community Check-In Program to strengthen NDIS safeguards in the NT",
           "url": "https://www.ndiscommission.gov.au/about-us/news-and-events/new-pilot-community-check-program-strengthen-ndis-safeguards-nt",
-          "source": "NDIS Commission"
-        },
-        {
-          "title": "New First Nations resources support safer and more informed participation in the NDIS",
-          "url": "https://www.ndiscommission.gov.au/about-us/news-and-events/new-first-nations-resources-support-safer-and-more-informed-participation",
           "source": "NDIS Commission"
         }
       ]
