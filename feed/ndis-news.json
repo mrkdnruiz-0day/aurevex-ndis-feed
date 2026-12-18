@@ -3,8 +3,8 @@
   "sources": [
     {
       "name": "NDIA",
-      "checkedAt": "2026-12-18T00:58:47.871Z",
-      "successAt": "2026-12-18T00:58:47.871Z",
+      "checkedAt": "2026-12-18T10:00:14.675Z",
+      "successAt": "2026-12-18T10:00:14.675Z",
       "available": true,
       "items": [
         {
@@ -41,8 +41,8 @@
     },
     {
       "name": "NDIS Commission",
-      "checkedAt": "2026-12-18T00:58:49.550Z",
-      "successAt": "2026-12-18T00:58:49.550Z",
+      "checkedAt": "2026-12-18T10:00:15.661Z",
+      "successAt": "2026-12-18T10:00:15.661Z",
       "available": true,
       "items": [
         {
@@ -68,11 +68,6 @@
         {
           "title": "NDIS regulator launches national inquiry into practices that restrict the liberty of people with disability",
           "url": "https://www.ndiscommission.gov.au/about-us/news-and-events/ndis-regulator-launches-national-inquiry-practices-restrict-liberty-people",
-          "source": "NDIS Commission"
-        },
-        {
-          "title": "New pilot Community Check-In Program to strengthen NDIS safeguards in the NT",
-          "url": "https://www.ndiscommission.gov.au/about-us/news-and-events/new-pilot-community-check-program-strengthen-ndis-safeguards-nt",
           "source": "NDIS Commission"
         }
       ]
