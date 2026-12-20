@@ -3,8 +3,8 @@
   "sources": [
     {
       "name": "NDIA",
-      "checkedAt": "2026-12-20T15:26:39.670Z",
-      "successAt": "2026-12-20T15:26:39.670Z",
+      "checkedAt": "2026-12-20T19:33:40.246Z",
+      "successAt": "2026-12-20T19:33:40.246Z",
       "available": true,
       "items": [
         {
@@ -41,9 +41,9 @@
     },
     {
       "name": "NDIS Commission",
-      "checkedAt": "2026-12-20T15:26:40.352Z",
-      "successAt": "2026-12-20T09:42:53.531Z",
-      "available": false,
+      "checkedAt": "2026-12-20T19:33:40.848Z",
+      "successAt": "2026-12-20T19:33:40.848Z",
+      "available": true,
       "items": [
         {
           "title": "Provider fact sheets updated to provide clearer guidance",
