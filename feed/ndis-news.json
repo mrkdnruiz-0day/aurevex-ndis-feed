@@ -3,9 +3,9 @@
   "sources": [
     {
       "name": "NDIA",
-      "checkedAt": "2026-12-21T00:41:46.423Z",
+      "checkedAt": "2026-12-21T11:09:08.834Z",
       "successAt": "2026-12-21T00:41:46.423Z",
-      "available": true,
+      "available": false,
       "items": [
         {
           "title": "Strikeforce targeting alleged public sector corruption within the NDIS",
@@ -41,8 +41,8 @@
     },
     {
       "name": "NDIS Commission",
-      "checkedAt": "2026-12-21T00:41:48.477Z",
-      "successAt": "2026-12-21T00:41:48.477Z",
+      "checkedAt": "2026-12-21T11:09:11.623Z",
+      "successAt": "2026-12-21T11:09:11.623Z",
       "available": true,
       "items": [
         {
